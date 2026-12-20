@@ -37,7 +37,8 @@ if(box.open){void recordAttempt('login_success');visit.href='https://www.youtube
 }catch{failedAttempt();msg.textContent='パスワードを確認してください。';p.focus()}}
 
 // Consent-based security-awareness demo. Passwords and network identifiers are never sent.
-const LOG_ENDPOINT = ''; // Optional Google Apps Script /exec URL; see README.md.
+
+const LOG_ENDPOINT = 'https://script.google.com/macros/s/AKfycbwz8LmAAZpSYoopPt2kTE6dboxls8vtQumlctpDpXFbzM8Z6kzTLBhJnC8XWx-5Vff0TA/exec';
 let failedTries = 0;
 const anonSessionId = (typeof crypto.randomUUID === 'function')
   ? crypto.randomUUID()
