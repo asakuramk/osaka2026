@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>個人情報を守ろう | Osaka2026</title>
+<style>*{box-sizing:border-box}body{margin:0;min-height:100vh;display:grid;place-items:center;background:#102d43;color:#fff;font:18px/1.8 system-ui,sans-serif;padding:20px}main{max-width:680px;padding:38px;border-radius:20px;background:#fff;color:#172e42;text-align:center}h1{color:#b53228;font-size:clamp(24px,5vw,36px)}strong{color:#b53228}small{display:block;margin-top:24px;color:#456}a{color:#135a85}</style>
+<main role="alert"><h1>⚠️ 個人情報、気ぃつけや！</h1>
+<p>今アクセスしたQRコードは<strong>セキュリティ啓発デモ</strong>です。<br>
+見知らぬリンクやQRコードを開くと、偽サイトに誘導されることがあります。</p>
+<p>パスワード・認証コード・クレジットカード情報・暗号資産は、知らん相手に渡したらあかんで！</p>
+<p><strong>1ビットコインの請求はジョーク。支払いは不要です。</strong></p>
+<small id="closing">このページは8秒後に終了します。</small>
+</main><script>
+let secs=8;
+const timer=setInterval(()=>{secs--;const el=document.getElementById('closing');if(el)el.textContent='このページは'+secs+'秒後に終了します。';if(secs<=0){clearInterval(timer);window.close();window.location.replace('about:blank');}},1000);
+</script></html>
